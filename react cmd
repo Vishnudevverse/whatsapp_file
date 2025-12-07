@@ -1,0 +1,49 @@
+npm i -g create-react-app
+npx create-react-app intro
+npm i react-icons
+for in folder: npx create-react-app ./
+
+TO LEARN:
+--------
+CLASS
+|--> STATE
+FUNCTIONAL
+|--> HOOKS(STATE) V18
+
+COMPONENT
+STATE
+PROPS
+REACT-ROUTER-DOM
+HOOKS
+
+dsznajder.es7-react-js-snippets
+skyran.js-jsx-snippets
+
+
+
+{
+fruits.map(
+    items=>
+    <div>
+        <h1>{items.key}</h1>
+        <h1>{items.val}</h1>
+    </div>
+    )
+}
+
+{
+fruits.map(
+    items=><card name={items.key} color="{items.val}"/>
+    )
+}
+export default fun card(props){
+    const{key,val}=props;
+    ...
+    ...
+}
+// In Counter.js
+export const Counter = () => { /* ... */ };
+export const AnotherExport = 'some value';
+
+// In another file
+import { Counter, AnotherExport } from './Counter'; // Must match names

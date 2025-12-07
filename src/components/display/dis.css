@@ -1,0 +1,44 @@
+.desktop {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: antiquewhite;
+}
+
+.deskhead {
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.deskuser {
+    display: flex;
+    align-items: center;
+}
+
+.deskicon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 10px;
+}
+
+.deskiconleft {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid white;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: green;
+}
+
+.deskiconleft div {
+    height: 20px;
+    border: 1px solid white;
+}
+
+.deskuser h3 {
+    margin-left: 5px;
+    color: white;
+}

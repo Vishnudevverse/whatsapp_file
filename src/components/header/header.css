@@ -1,0 +1,19 @@
+.header{
+    padding: 5px;
+    display: flex;
+    flex-direction: row;
+    /* position: fixed;
+    top: 0;
+    right: 0;
+    left: 0; */
+    color: white;
+    justify-content: space-between
+}
+.iconholder{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+    gap: 10px;
+    cursor: pointer;
+    padding: inherit;
+}

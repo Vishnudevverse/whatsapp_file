@@ -1,0 +1,21 @@
+.chatinput {
+    position: sticky;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    padding: 10px;
+    justify-content: space-around;
+}
+
+.chatinput input {
+    width: 80%;
+    border: none;
+    color: white;
+    outline: none;
+    font-size: 1.25rem;
+}
+
+.chatinput input::placeholder{
+    color: white;
+    font-size: 1rem;
+}
